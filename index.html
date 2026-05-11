@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ruang Cetak | Dari Ide Menjadi Nyata</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f8f9fc;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0A2A66;
+      color: white;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(10,42,102,0.8), rgba(10,42,102,0.8)),
+      url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 100px 8%;
+      text-align: left;
+    }
+
+    .hero h1 {
+      font-size: 60px;
+      margin-bottom: 10px;
+    }
+
+    .hero span {
+      color: #F5B400;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 28px;
+      background: #F5B400;
+      color: #0A2A66;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+    }
+
+    section {
+      padding: 70px 8%;
+    }
+
+    h2 {
+      color: #0A2A66;
+      margin-bottom: 20px;
+      font-size: 36px;
+    }
+
+    .services, .packages, .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .card h3 {
+      color: #0A2A66;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 28px;
+      color: #F5B400;
+      font-weight: bold;
+      margin: 15px 0;
+    }
+
+    .portfolio img {
+      width: 100%;
+      border-radius: 12px;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    footer {
+      background: #0A2A66;
+      color: white;
+      padding: 50px 8%;
+      text-align: center;
+    }
+
+    footer a {
+      color: #F5B400;
+      text-decoration: none;
+    }
+
+    @media(max-width:768px) {
+      .hero h1 {
+        font-size: 42px;
+      }
+
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>RUANG <span style="color:#F5B400;">CETAK</span></h2>
+  <nav>
+    <a href="#about">Tentang</a>
+    <a href="#services">Layanan</a>
+    <a href="#wedding">Wedding</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>RUANG <span>CETAK</span></h1>
+  <p>Dari Ide Menjadi Nyata</p>
+  <p>Solusi percetakan, desain grafis, foto video wedding & photobooth profesional.</p>
+  <a href="https://wa.me/6285215627559" class="btn">Pesan Sekarang</a>
+</section>
+
+<section id="about">
+  <h2>Kenapa Harus Ruang Cetak?</h2>
+  <p>
+    Ruang Cetak hadir untuk kebutuhan printing, branding bisnis, desain kreatif,
+    hingga dokumentasi wedding dengan kualitas premium dan pelayanan profesional.
+  </p>
+</section>
+
+<section id="services">
+  <h2>Layanan Kami</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Cetak Digital</h3>
+      <p>Banner, stiker, poster, brosur, kartu nama.</p>
+    </div>
+    <div class="card">
+      <h3>Desain Grafis</h3>
+      <p>Logo, feed Instagram, company profile, branding.</p>
+    </div>
+    <div class="card">
+      <h3>Cetak Buku & Nota</h3>
+      <p>Buku custom, nota NCR, invoice, kwitansi.</p>
+    </div>
+    <div class="card">
+      <h3>Undangan</h3>
+      <p>Undangan cetak & digital website.</p>
+    </div>
+  </div>
+</section>
+
+<section id="wedding">
+  <h2>Paket Wedding</h2>
+  <div class="packages">
+    <div class="card">
+      <h3>Silver</h3>
+      <div class="price">Rp2.500.000</div>
+      <p>1 Photographer</p>
+      <p>100 Edited Photos</p>
+    </div>
+
+    <div class="card">
+      <h3>Gold</h3>
+      <div class="price">Rp4.500.000</div>
+      <p>Photo + Video</p>
+      <p>Highlight Video</p>
+    </div>
+
+    <div class="card">
+      <h3>Platinum</h3>
+      <div class="price">Rp7.500.000</div>
+      <p>Drone + Same Day Edit</p>
+      <p>Album + Flashdisk</p>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="portfolio">
+    <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231" alt="">
+    <img src="https://images.unsplash.com/photo-1519741497674-611481863552" alt="">
+    <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36" alt="">
+  </div>
+</section>
+
+<footer id="contact">
+  <h2>Hubungi Kami</h2>
+  <p>📍 Jl. Durian 1 - Kota Palu</p>
+  <p>📞 085215627559</p>
+  <p>📷 Instagram: <a href="https://instagram.com/ruangcetak.palu">@ruangcetak.palu</a></p>
+  <br>
+  <p>© 2026 Ruang Cetak — Dari Ide Menjadi Nyata</p>
+</footer>
+
+</body>
+</html>
